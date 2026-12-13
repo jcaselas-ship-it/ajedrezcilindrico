@@ -1,0 +1,17 @@
+{
+  "name": "Ajedrez Cilíndrico",
+  "short_name": "Ajedrez Cil.",
+  "description": "Ajedrez con las columnas a y h conectadas: contra la IA, a 2 jugadores u online.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141517",
+  "theme_color": "#141517",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
